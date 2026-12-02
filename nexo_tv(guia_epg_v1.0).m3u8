@@ -435,9 +435,6 @@ https://cablered.iptvperu.tv:1936/cablered/Liga1_new/playlist.m3u8
 #EXTINF:-1 tvg-id="603dtv.pe" tvg-logo="https://i.imgur.com/Uxrr2qP.png" group-title="¡FÚTBOL!", PE | L1 Max
 https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="tigo-sports.py" tvg-logo="https://i.imgur.com/Tl22y17.png" group-title="¡FÚTBOL!", PY | Tigo Sports
-http://45.170.130.224:8000/play/a04k/index.m3u8?hls
-
 #EXTINF:-1 tvg-id="210dtv.cl" tvg-logo="https://i.imgur.com/eIqVLpG.png" group-title="CINE & SERIES", CINE | AMC
 https://streaming.onnethn.com/AMC/playlist.m3u8
 
@@ -510,37 +507,37 @@ http://38.7.197.119:4000/play/a008/index.m3u8
 #EXTINF:-1 tvg-id="de-pelicula.mx" tvg-logo="https://i.imgur.com/5qNYRyw.png" group-title="CINE & SERIES", CINE | De Película
 http://187.245.231.227:8000/play/a0v4/index.m3u8
 
-#EXTINF:-1 tvg-id="3" tvg-logo="https://i.imgur.com/4rAj1Wj.png" group-title="¡KIDS!", KIDS | Cartoonito
+#EXTINF:-1 tvg-id="3" tvg-logo="https://i.imgur.com/4rAj1Wj.png" group-title="KIDS", KIDS | Cartoonito
 https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
 
-#EXTINF:-1 tvg-id="529" tvg-logo="https://i.imgur.com/nU0dGRJ.png" group-title="¡KIDS!", KIDS | Cartoon Network
+#EXTINF:-1 tvg-id="529" tvg-logo="https://i.imgur.com/nU0dGRJ.png" group-title="KIDS", KIDS | Cartoon Network
 https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8
 
-#EXTINF:-1 tvg-id="330dtv.co" tvg-logo="https://i.imgur.com/aQoAV77.png" group-title="¡KIDS!", KIDS | Discovery Kids
+#EXTINF:-1 tvg-id="330dtv.co" tvg-logo="https://i.imgur.com/aQoAV77.png" group-title="KIDS", KIDS | Discovery Kids
 https://cablered.iptvperu.tv:1936/cablered/discoverykids_new/playlist.m3u8
 
-#EXTINF:-1 tvg-id="1317dtv.cl" tvg-logo="https://i.imgur.com/vsR8kLn.png" group-title="¡KIDS!", KIDS | Baby TV
+#EXTINF:-1 tvg-id="1317dtv.cl" tvg-logo="https://i.imgur.com/vsR8kLn.png" group-title="KIDS", KIDS | Baby TV
 https://streaming.onnethn.com/BABY_TV/playlist.m3u8
 
-#EXTINF:-1 tvg-id="312dtv.cl" tvg-logo="https://i.imgur.com/nP1efFw.png" group-title="¡KIDS!", KIDS | Disney Channel
+#EXTINF:-1 tvg-id="312dtv.cl" tvg-logo="https://i.imgur.com/nP1efFw.png" group-title="KIDS", KIDS | Disney Channel
 https://cablered.iptvperu.tv:1936/cablered/disneychannel_new/playlist.m3u8
 
-#EXTINF:-1 tvg-id="315dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_08/small.disneyjr.png.bbcff297cf62aca4b39b523aa15a355e.png" group-title="¡KIDS!", KIDS | Disney Jr.
+#EXTINF:-1 tvg-id="315dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_08/small.disneyjr.png.bbcff297cf62aca4b39b523aa15a355e.png" group-title="KIDS", KIDS | Disney Jr.
 https://streaming.onnethn.com/DISNEY_JR_HD/playlist.m3u8
 
-#EXTINF:-1 tvg-id="308dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2023_08/small_Nick.png.82ff06e4bc20c8a51e870cd0bcf54bfb.png" group-title="¡KIDS!", KIDS | Nickelodeon
+#EXTINF:-1 tvg-id="308dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2023_08/small_Nick.png.82ff06e4bc20c8a51e870cd0bcf54bfb.png" group-title="KIDS", KIDS | Nickelodeon
 http://38.87.224.20:2220/play/a032/index.m3u8
 
-#EXTINF:-1 tvg-id="309dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/small.NickJr..png.769964a47a83594f74ab6a2011655cb4.png" group-title="¡KIDS!", KIDS | Nick Jr.
+#EXTINF:-1 tvg-id="309dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_02/small.NickJr..png.769964a47a83594f74ab6a2011655cb4.png" group-title="KIDS", KIDS | Nick Jr.
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
 
-#EXTINF:-1 tvg-id="dreamworks.la" tvg-logo="https://i.imgur.com/OcXU3KA.png" group-title="¡KIDS!", KIDS | Dreamworks
+#EXTINF:-1 tvg-id="dreamworks.la" tvg-logo="https://i.imgur.com/OcXU3KA.png" group-title="KIDS", KIDS | Dreamworks
 https://cablered.iptvperu.tv:1936/cablered/dreamworks.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="651" tvg-logo="https://i.imgur.com/yxqYnSA.png" group-title="¡KIDS!", KIDS | Plim Plim
+#EXTINF:-1 tvg-id="651" tvg-logo="https://i.imgur.com/yxqYnSA.png" group-title="KIDS", KIDS | Plim Plim
 https://cablered.iptvperu.tv:1936/cablered/plimplim.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="3" tvg-logo="https://i.imgur.com/24jtSNy.png" group-title="¡KIDS!", KIDS | Tooncast
+#EXTINF:-1 tvg-id="3" tvg-logo="https://i.imgur.com/24jtSNy.png" group-title="KIDS", KIDS | Tooncast
 https://cablered.iptvperu.tv:1936/Cablered/Tooncast/playlist.m3u8
 
 #EXTINF:-1 tvg-id="734dtv.cl" tvg-logo="https://i.imgur.com/wBM7qjB.png" group-title="ESTILO Y CULTURA", CUL | Animal Planet
