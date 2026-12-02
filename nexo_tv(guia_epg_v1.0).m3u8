@@ -520,7 +520,7 @@ http://187.245.231.227:8000/play/a0v4/index.m3u8
 https://cablered.iptvperu.tv:1936/cablered/cartoonnetwork_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="528" tvg-logo="https://i.imgur.com/4rAj1Wj.png" group-title="KIDS", KIDS | Cartoonito
-https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
+https://cablered.iptvperu.tv:1936/cablered/Cartoonito/playlist.m3u8
 
 #EXTINF:-1 tvg-id="330dtv.co" tvg-logo="https://i.imgur.com/aQoAV77.png" group-title="KIDS", KIDS | Discovery Kids
 https://cablered.iptvperu.tv:1936/cablered/discoverykids_new/playlist.m3u8
@@ -535,7 +535,7 @@ https://streaming.onnethn.com/BABY_TV/playlist.m3u8
 https://cablered.iptvperu.tv:1936/cablered/disneychannel_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="315dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2024_08/small.disneyjr.png.bbcff297cf62aca4b39b523aa15a355e.png" group-title="KIDS", KIDS | Disney Jr.
-https://streaming.onnethn.com/DISNEY_JR_HD/playlist.m3u8
+https://cablered.iptvperu.tv:1936/cablered/disneyjunior_new/playlist.m3u8
 
 #EXTINF:-1 tvg-id="308dtv.cl" tvg-logo="https://foros.forounivers.com/uploads/monthly_2023_08/small_Nick.png.82ff06e4bc20c8a51e870cd0bcf54bfb.png" group-title="KIDS", KIDS | Nickelodeon
 http://38.87.224.20:2220/play/a032/index.m3u8
