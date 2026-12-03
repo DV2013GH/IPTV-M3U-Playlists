@@ -663,7 +663,7 @@ https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #EXTINF:-1 tvg-id="704dtv.cl" tvg-logo="https://i.imgur.com/XTmxd1m.png" group-title="NOTICIAS", NOT | CNN en Español
 https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 
-#EXTINF:-1 tvg-id="aztecainternacional.la" tvg-logo="https://images.pluto.tv/channels/646cce4d1593940008a33f09/colorLogoPNG.png" group-title="INTERNACIONAL", INT | Azteca Internacional
+#EXTINF:-1 tvg-id="646cce4d1593940008a33f09" tvg-logo="https://images.pluto.tv/channels/646cce4d1593940008a33f09/colorLogoPNG.png" group-title="INTERNACIONAL", INT | Azteca Internacional
 http://201.174.175.3:8000/play/a0m5/index.m3u8
 
 #EXTINF:-1 tvg-id="134dtv.co" tvg-logo="https://i.imgur.com/eRPVeOF.png" group-title="INTERNACIONAL", INT | Caracol Internacional
