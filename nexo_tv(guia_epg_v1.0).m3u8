@@ -69,11 +69,17 @@ https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea
 #EXTINF:-1 tvg-id="28clarovideo.pe" tvg-logo="https://i.imgur.com/D4umrme.png" group-title="PERÚ", (023) TV Cosmos Perú
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 
-#EXTINF:-1 tvg-id="550mvstr.pe" tvg-logo="https://i.imgur.com/PLs14cq.png" group-title="PERÚ", (024) Congreso TV Perú
-http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/269047.m3u8
+#EXTINF:-1 tvg-id="41mvstr.pe" tvg-logo="https://i.imgur.com/MJipQJl.png" group-title="PERÚ", (024) Neo TV Perú
+https://live-evg7.tv360.bitel.com.pe/bitel/neotvSRT/playlist.m3u8
 
-#EXTINF:-1 tvg-id="justiciatv.pe" tvg-logo="https://i.imgur.com/ScJGLOP.png" group-title="PERÚ", (025) Justicia TV Perú
+#EXTINF:-1 tvg-id="8610mvstr.pe" tvg-logo="https://i.imgur.com/GYPRgfH.png" group-title="PERÚ", (025) Nativa Perú
+https://oneplay.iptvperu.tv:1936/static/nativa1.stream/chunks.m3u8
+
+#EXTINF:-1 tvg-id="justiciatv.pe" tvg-logo="https://i.imgur.com/ScJGLOP.png" group-title="PERÚ", (026) Justicia TV Perú
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
+
+#EXTINF:-1 tvg-id="550mvstr.pe" tvg-logo="https://i.imgur.com/PLs14cq.png" group-title="PERÚ", (027) Congreso TV Perú
+http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/269047.m3u8
 
 #EXTINF:-1 tvg-id="mega.cl" tvg-logo="https://i.imgur.com/viJRTwI.png" group-title="CHILE", CL | Mega
 http://181.78.88.113:9800/play/a066/index.m3u8
@@ -114,11 +120,8 @@ http://181.78.88.113:9800/play/a09m/index.m3u8
 #EXTINF:-1 tvg-id="801mvstr.cl" tvg-logo="https://i.imgur.com/S0eB6q2.png" group-title="CHILE", CL | Zona Latina
 http://45.170.130.224:8000/play/a00x/index.m3u8
 
-#EXTINF:-1 tvg-id="120dtv.ar" tvg-logo="https://i.imgur.com/UsEdkaO.png" group-title="ARGENTINA", AR | America TV
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090632&extension=m3u8
-
 #EXTINF:-1 tvg-id="123dtv.ar" tvg-logo="https://i.imgur.com/fPZE8xv.png" group-title="ARGENTINA", AR | Telefe
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090562&extension=m3u8
+http://190.60.60.114:8000/play/a00r/index.m3u8
 
 #EXTINF:-1 tvg-id="121dtv.ar" tvg-logo="https://i.imgur.com/0jJMxg6.png" group-title="ARGENTINA", AR | Canal Siete
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090558&extension=m3u8
@@ -128,6 +131,9 @@ http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090564&exte
 
 #EXTINF:-1 tvg-id="124dtv.ar" tvg-logo="https://i.imgur.com/Qoy7esi.png" group-title="ARGENTINA", AR | El Trece
 http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090590&extension=m3u8
+
+#EXTINF:-1 tvg-id="120dtv.ar" tvg-logo="https://i.imgur.com/UsEdkaO.png" group-title="ARGENTINA", AR | America TV
+http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090632&extension=m3u8
 
 #EXTINF:-1 tvg-id="125dtv.ar" tvg-logo="https://i.imgur.com/RJa0cNq.png" group-title="ARGENTINA", AR | NET TV
 https://unlimited6-cl.dps.live/nettv/nettv.smil/playlist.m3u8
