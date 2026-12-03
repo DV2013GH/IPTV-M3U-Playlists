@@ -78,10 +78,7 @@ http://190.93.224.42/KARIBENA/index.m3u8
 #EXTINF:-1 tvg-id="28clarovideo.pe" tvg-logo="https://i.imgur.com/OriOis7.png" group-title="PERÚ", (026) TV Cosmos Perú
 https://videoserver.tmcreativos.com:19360/tvcosmos/tvcosmos.m3u8
 
-#EXTINF:-1 tvg-id="550mvstr.pe" tvg-logo="https://i.imgur.com/PLs14cq.png" group-title="PERÚ", (027) Congreso TV Perú
-http://tvdirect.pro:8080/live/tupadre10/Chrisxd10/269047.m3u8
-
-#EXTINF:-1 tvg-id="justiciatv.pe" tvg-logo="https://i.imgur.com/yjClr2L.png" group-title="PERÚ", (028) Justicia TV Perú
+#EXTINF:-1 tvg-id="justiciatv.pe" tvg-logo="https://i.imgur.com/yjClr2L.png" group-title="PERÚ", (027) Justicia TV Perú
 http://190.93.224.42/JUSTICIA-TV/index.m3u8
 
 #EXTINF:-1 tvg-id="mega.cl" tvg-logo="https://i.imgur.com/viJRTwI.png" group-title="CHILE", CL | Mega
